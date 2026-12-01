@@ -8,7 +8,11 @@ Projeto desenvolvido na disciplina de **TOESI** do curso de **Análise e Desenvo
   <img src="docs/midia/genius_ovni.jpg" width="420" alt="Genius OVNI visto de cima">
 </p>
 
-🎬 **Vídeo de demonstração:** [`docs/midia/video_demonstracao.mp4`](docs/midia/video_demonstracao.mp4)
+
+### 🎬 Vídeo de demonstração
+https://github.com/user-attachments/assets/bb0b8c1e-9178-41aa-8323-39c1fd975f2e
+
+
 
 ---
 
